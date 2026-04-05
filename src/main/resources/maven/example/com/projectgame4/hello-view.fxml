@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="711.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="maven.example.com.projectgame4.HelloController">
+   <children>
+      <ImageView fx:id="bg1" fitHeight="400.0" fitWidth="718.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../images/Pr_back_gr.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="bg2" fitHeight="400.0" fitWidth="718.0" layoutX="711.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../images/Pr_back_gr.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="player" fitHeight="129.0" fitWidth="85.0" layoutX="21.0" layoutY="247.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../images/player1.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="enemy" fitHeight="50.0" fitWidth="51.0" layoutX="717.0" layoutY="336.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../images/enemy_komar1.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="labelPause" focusTraversable="false" layoutX="247.0" layoutY="147.0" text="Pause" visible="false">
+         <font>
+            <Font name="Tw Cen MT Condensed Extra Bold" size="96.0" />
+         </font>
+      </Label>
+      <Label fx:id="labelLose" focusTraversable="false" layoutX="257.0" layoutY="157.0" text="Lose(" visible="false">
+         <font>
+            <Font name="Tw Cen MT Condensed Extra Bold" size="96.0" />
+         </font>
+      </Label>
+      <Label layoutX="442.0" layoutY="11.0" text="score :" textFill="WHITE">
+         <font>
+            <Font name="Segoe UI Black" size="34.0" />
+         </font>
+      </Label>
+      <Label fx:id="scoreCount" layoutX="556.0" layoutY="4.0" prefHeight="70.0" prefWidth="156.0" text="0" textFill="WHITE">
+         <font>
+            <Font name="Segoe UI Black" size="26.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
